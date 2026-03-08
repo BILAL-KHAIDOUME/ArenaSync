@@ -14,6 +14,7 @@ function TournamentCard({ tournament }) {
 
       <StatusBadge status={tournament.status} />
 
+
       <p className="text-gray-500 mb-3">{tournament.description}</p>
       <hr />
       <div className="flex items-center  ">
