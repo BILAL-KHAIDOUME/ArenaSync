@@ -1,13 +1,14 @@
 export const tournamentData = [
   {
     id: "t1",
+    sportimage: "/assets/badminton.png",
     title: "Shuttle Masters League",
     sport: "Badminton",
     status: "On Going", // UtilisÃ© pour la couleur du StatusBadge (ex: success/green)
     date: "October 12, 2025",
     location: "Badminton Hall 1",
     description: "Top players battle it out with skillful rallies and powerful smashes.",
-    participantsCount: "24/32",
+    participantsCount: "24/32 Participants",
     format: "Single Elimination",
     type: "Public",
     participants: [
@@ -19,6 +20,7 @@ export const tournamentData = [
   },
   {
     id: "t2",
+    sportimage: "/assets/basketball.png",
     title: "Hoops Championship",
     sport: "Basketball",
     status: "Upcoming", // UtilisÃ© pour la couleur du StatusBadge (ex: primary/blue)
@@ -32,6 +34,7 @@ export const tournamentData = [
   },
   {
     id: "t3",
+    sportimage: "/assets/ali.png",
     title: "Ring Masters League",
     sport: "Boxing",
     status: "Pending",

@@ -11,6 +11,9 @@ export default {
         customGreen: '#008768',
   
       },
+      fontFamily: {
+        manrope: ['Manrope', 'sans-serif'],
+      },
     },
   },
   plugins: [],

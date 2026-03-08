@@ -5,3 +5,6 @@
   --color-customgreen: #008768;
   --color-customgray: #B9B9F6;
 }
+body {
+  font-family: 'Manrope', sans-serif;
+}

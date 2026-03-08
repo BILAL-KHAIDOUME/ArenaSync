@@ -3,7 +3,7 @@ function Header(){
         <>
     <header className=" h-60 flex flex-col bg-gradient-to-b from-[#1606f1] to-transparent">
     <div className="flex justify-between mt-16">
-        <h1 className="text-white font-serif font-bold ml-4 text-2xl">Good morning, <br /> Samuel Walker!</h1>
+        <h1 className="text-white  font-bold ml-4 text-2xl">Good morning, <br /> Samuel Walker!</h1>
 
     <div className="flex gap-4 mr-2">
         <div className="bg-customgray rounded-full flex items-center justify-center w-14 h-14">
