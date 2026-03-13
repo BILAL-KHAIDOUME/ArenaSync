@@ -1,27 +1,37 @@
-import Header from "./components/header";
-import ParticipantRow from "./components/ParticipantRow";
-import { tournamentData } from "./data/tournamentDB";
-import TournamentCard from "./components/TournamentCard";
+import Header from "./components/Header";
+// import ParticipantRow from "./components/ParticipantRow";
+// import { tournamentData } from "./data/TournamentDB";
+// import TournamentCard from "./components/TournamentCard";
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+// import CardsDetails from "./components/cardsDetails";
+// import CardsDetails from "./components/CardsDetails";
+// import Footer from "./components/Footer";
+import Home from "./pages/Home";
+import CardsDetails from "./components/cardsDetails";
+
 
 function App(){
   
   return(
     <>
-    <Header/>
-    <div className="p-6">
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <BrowserRouter>
 
-        {tournamentData.map((tournament, index) => (
-          <TournamentCard
-            key={index}
-            tournament={tournament}
-          />
-        ))}
+        <Header/>
+      
 
-      </div>
+        <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/card" element={<Home />} />
+        <Route path="/tournament/:id" element={<CardsDetails />} />
+      </Routes>
+    
+    </BrowserRouter>
+   
 
-    </div>
+
+  
+  
     
     </>
     
