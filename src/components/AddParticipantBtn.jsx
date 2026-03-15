@@ -9,8 +9,9 @@ function AddParticipantBtn({ onClick }) {
       </button>
 
     </div>
-    
+
   );
+  
 }
 
 export default AddParticipantBtn;
