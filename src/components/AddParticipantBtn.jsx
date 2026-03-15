@@ -11,8 +11,9 @@ function AddParticipantBtn({ onClick }) {
     </div>
 
   );
-  
+
 
 }
+
 
 export default AddParticipantBtn;
