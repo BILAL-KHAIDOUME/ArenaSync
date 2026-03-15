@@ -1,4 +1,5 @@
-function Header(){
+
+function Header({search, setSearch}){
     return(
         <>
     <header className=" h-60 flex flex-col bg-gradient-to-b from-[#1606f1] to-transparent">
@@ -24,9 +25,11 @@ function Header(){
       className="bg-white h-12 w-full rounded-2xl pl-12 pr-14 shadow-sm focus:outline-none"
       type="text"
       placeholder="Search..."
+      value={search}
+      onChange={(e) => setSearch(e.target.value)}
     />
 
-    {/* Search icon */}
+    
     <svg
       className="absolute left-4 top-1/2 -translate-y-1/2"
       xmlns="http://www.w3.org/2000/svg"
@@ -40,7 +43,7 @@ function Header(){
       />
     </svg>
 
-    {/* Filter button */}
+    
     <div className="bg-customblue rounded-xl w-10 h-10 absolute right-2 top-1/2 -translate-y-1/2 flex items-center justify-center cursor-pointer">
       <svg
         xmlns="http://www.w3.org/2000/svg"
