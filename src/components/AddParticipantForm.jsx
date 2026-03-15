@@ -6,6 +6,7 @@ function AddParticipantForm({ form, onChange, onAdd, onCancel }) {
         <h2 className="text-xl font-bold mb-4">Add Participant</h2>
 
         <div className="space-y-3">
+            
 
           <div>
             <label className="block text-sm font-medium mb-1">Name *</label>
