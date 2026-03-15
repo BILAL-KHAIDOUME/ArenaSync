@@ -7,6 +7,7 @@ function AddParticipantBtn({ onClick }) {
       >
         + Add Participant
       </button>
+      
     </div>
   );
 }
