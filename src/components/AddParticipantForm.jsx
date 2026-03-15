@@ -37,6 +37,7 @@ function AddParticipantForm({ form, onChange, onAdd, onCancel }) {
           <div>
             
             <label className="block text-sm font-medium mb-1">Status</label>
+            
             <select
               name="status"
               value={form.status}
